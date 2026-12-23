@@ -1,0 +1,36 @@
+name: Bug 反馈
+description: 报告功能异常、页面兼容问题或报错
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 涉及平台 / 组件
+      options:
+        - B 站（bilibili.com）
+        - 抖音（douyin.com）
+        - 小红书（xiaohongshu.com）
+        - 共享后端 / 自建节点（server）
+        - 扩展设置页 / 其他
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 浏览器与扩展版本
+      placeholder: "例如：Chrome 135 / VideoAIGuard v2.0.3（如有 BewlyBewly 等美化插件请一并说明）"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: "请简述复现步骤、实际现象与期望表现"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图或控制台日志（可选）
+      placeholder: "可在高级设置页开启「启用调试日志」后复制相关报错，粘贴前请移除个人 API Key"
